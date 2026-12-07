@@ -148,7 +148,6 @@ public class StudentManagementSystem {
         }
 
         double total = 0;
-
         System.out.println("\n===== STUDENT REPORT =====");
 
         for (Student s : students) {
