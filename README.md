@@ -1,151 +1,96 @@
-# Java-Development-Internship---Task-1-Sumerix-Global
+# Sumerix Global – Java Development Internship
+## Task 1: Java Fundamentals and Practical Implementation
 
-**Organization:** Sumerix Global  
 **Intern:** Alisha Kashyap  
-**Technology:** Java  
-**JDK Version:** JDK 25  
+**Internship:** Java Development Internship  
+**Organisation:** Sumerix Global  
+**Language:** Java  
 **IDE:** IntelliJ IDEA  
-**Repository:** Java Development Internship — Task 1
+**JDK:** JDK 25.0.1  
 
----
+## Project Overview
 
-## 1. Project Overview
+This repository contains the practical work completed for Task 1 of the Sumerix Global Java Development Internship.
 
-This repository contains the practical exercises and mini project completed as part of Task 1 of the Sumerix Global Java Development Internship.
+The task focuses on building a foundation in Java programming, understanding object-oriented programming concepts, practising problem-solving, handling exceptions, and learning Git and GitHub.
 
-The objective is to develop a foundation in Java programming, understand object-oriented programming concepts, practise problem-solving, and gain experience using development tools such as IntelliJ IDEA, Git, and GitHub.
+## Technologies Used
 
-## 2. Technologies Used
-
-- Java (JDK 25)
+- Java
+- JDK 25.0.1
 - IntelliJ IDEA
 - Git
 - GitHub
-- Windows
 
-## 3. Project Structure
+## Project Structure
 
 ```text
-src/
-├── partb_fundamentals/
-│   ├── Calculator.java
-│   ├── AreaCalculator.java
-│   ├── TemperatureConverter.java
-│   ├── CurrencyConverter.java
-│   └── StudentMarksCalculator.java
+Sumerix-Java-Internship-Task-1/
 │
-├── partc_controlstatements/
-│   ├── ATMMenu.java
-│   ├── ElectricityBill.java
-│   ├── GradeCalculator.java
-│   ├── NumberGuessingGame.java
-│   └── VotingEligibility.java
+├── src/
+│   ├── partb_fundamentals/
+│   ├── partc_controlstatements/
+│   ├── partd_arrays_methods/
+│   ├── parte_oop/
+│   ├── partf_exceptionhandling/
+│   └── parth_studentmanagement/
+|
+├── screenshots/
+├── documentation/
+│   ├── Project Documentation PDF
+│   └── Daily Progress Log DOCX
 │
-├── partd_arrays_methods/
-│   ├── ArraySorting.java
-│   ├── AverageMarks.java
-│   ├── LargestNumber.java
-│   ├── LinearSearch.java
-│   └── SmallestNumber.java
-│
-├── parte_oop/
-│   ├── BankAccount.java
-│   ├── Book.java
-│   ├── Employee.java
-│   ├── Student.java
-│   └── Vehicle.java
-│
-├── partf_exceptionhandling/
-│   ├── ArrayIndexException.java
-│   ├── DivisionException.java
-│   └── InvalidInputException.java
-│
-└── parth_studentmanagement/
-    ├── Student.java
-    └── StudentManagementSystem.java
+├── .gitignore
+└── README.md
 ```
 
-## 4. Topics Covered
+## Topics Covered
 
-### Part B — Java Fundamentals
-- Variables and data types
-- Operators
-- Basic input and output
-- Mathematical calculations
-- Type conversion concepts
+### Part B – Java Fundamentals
+Variables, data types, operators, input/output, and type casting.
 
-### Part C — Control Statements
-- Conditional statements
-- Switch statements
-- Loops
-- Menu-driven programs
-- Number guessing
+Practical programs include calculators, area calculation, temperature conversion, currency conversion, and student marks calculation.
 
-### Part D — Arrays and Methods
-- Array operations
-- Searching
-- Sorting
-- Finding maximum and minimum values
-- Average calculations
+### Part C – Control Statements
+Conditional statements, switch statements, and loops.
 
-### Part E — Object-Oriented Programming
-- Classes and objects
-- Constructors
-- Encapsulation
-- Object behaviour
+### Part D – Arrays and Methods
+Array operations, searching, sorting, methods, and calculations.
 
-### Part F — Exception Handling
-- Try-catch
-- Handling division errors
-- Invalid input
-- Array index errors
+### Part E – Object-Oriented Programming
+Classes, objects, constructors, encapsulation, and access modifiers.
 
-### Part H — Student Management System
-A console-based application demonstrating student record management.
+### Part F – Exception Handling
+Try-catch-finally blocks and common exceptions.
 
-Features include:
-- Add student
-- View students
-- Search student
-- Update student
-- Delete student
-- Display student report
+### Part H – Mini Project
+Console-Based Student Management System.
 
-## 5. How to Run the Programs
+## Screenshots and Documentation
 
-1. Install the Java Development Kit (JDK).
+The `screenshots` folder contains practical program output screenshots.
+
+The `documentation` folder contains the project documentation and daily progress log.
+
+## How to Run
+
+1. Clone or download this repository.
 2. Open the project in IntelliJ IDEA.
-3. Navigate to the required package inside `src`.
-4. Open the Java class you want to execute.
-5. Click the Run button or use the Run command in IntelliJ IDEA.
+3. Configure the JDK.
+4. Open the required Java source file.
+5. Run the program.
 
-Each exercise can be executed independently.
+## Learning Outcomes
 
-## 6. GitHub Repository
+- Understanding Java programming fundamentals.
+- Applying object-oriented programming concepts.
+- Working with arrays, methods, and control statements.
+- Understanding exception handling.
+- Using Git and GitHub for version control.
+- Developing a basic console-based Java project.
 
-The source code is maintained using Git and hosted on GitHub.
-
-**Repository Link:**  
-https://github.com/kashyapalisha/Java-Development-Internship---Task-1-Sumerix-Global
-
-## 7. Learning Outcomes
-
-Through this task, I practised:
-
-- Writing and executing Java programs.
-- Applying fundamental programming concepts.
-- Understanding object-oriented programming.
-- Working with arrays, methods, and exception handling.
-- Developing a console-based management application.
-- Using Git for version control.
-- Uploading and maintaining source code on GitHub.
-
-## 8. Author
+## Author
 
 **Alisha Kashyap**  
-Java Development Intern  
-Sumerix Global
-
----
-
-*This repository represents my practical learning and development work for Java Development Internship — Task 1.*
+BCA
+Java Development Intern – Sumerix Global
